@@ -1,0 +1,24 @@
+private_data/*
+venv/
+logs/
+__pycache__/
+*.pyc
+*.pyo
+.idea/
+test/
+*.egg-info/
+*.egg
+*.db
+*.sqlite
+*.sqlite3
+*.pyd
+*.pdb
+*.so
+*.log
+cert/
+.venv/
+
+# 环境变量（保留模板 .env.example）
+.env
+.env.*
+!.env.example
