@@ -2,7 +2,7 @@
 
 ## 1. 需求概述
 
-将 `Flask-Backend-Tutorial` 仓库打造为一个通用且标准的 Flask 骨架项目，包含：
+将 `flask-advanced-project-template` 仓库打造为一个通用且标准的 Flask 骨架项目，包含：
 
 - 应用工厂模式（create_app）
 - 分层架构：路由层 → 服务层 → 数据访问层（Model）
@@ -21,7 +21,7 @@
 ### 新建文件
 
 ```
-Flask-Backend-Tutorial/
+flask-advanced-project-template/
 ├── wsgi.py                          # Gunicorn 入口（load_dotenv(ENV_FILE) 后 create_app）
 ├── celery_worker.py                 # Celery worker 入口（create_app + app_context().push() + 导入任务模块）
 ├── requirements.txt                 # 依赖清单

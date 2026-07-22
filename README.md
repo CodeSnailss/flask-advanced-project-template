@@ -1,4 +1,4 @@
-[![SVG Banners](https://svg-banners.vercel.app/api?type=origin&text1=Flask-Backend-Tutorial🤠&width=800&height=210)](https://github.com/Luminrora/Flask-Backend-Tutorial)
+[![SVG Banners](https://svg-banners.vercel.app/api?type=origin&text1=flask-advanced-project-template🤠&width=800&height=210)](https://github.com/CodeSnailss/flask-advanced-project-template)
 
 一个通用、标准的 Flask 后端骨架项目，用于日常开发时对照架构、中间件与开发规范。内置应用工厂、分层架构、Celery + RabbitMQ 异步任务、统一响应规范、flasgger 路由注释规范、JWT 鉴权与 Redis 缓存，并提供 Docker 一键部署。
 
@@ -16,7 +16,7 @@
 ## 目录结构
 
 ```
-Flask-Backend-Tutorial/
+flask-advanced-project-template/
 ├── wsgi.py               # Gunicorn 入口
 ├── celery_worker.py      # Celery worker 入口
 ├── requirements.txt
